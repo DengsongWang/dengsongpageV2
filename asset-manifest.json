@@ -1,0 +1,29 @@
+{
+  "files": {
+    "main.css": "/dengsongpageV2/static/css/main.934d7894.css",
+    "main.js": "/dengsongpageV2/static/js/main.fadc3127.js",
+    "static/js/787.f98c63ca.chunk.js": "/dengsongpageV2/static/js/787.f98c63ca.chunk.js",
+    "static/media/newsreader-latin-opsz-italic.woff2": "/dengsongpageV2/static/media/newsreader-latin-opsz-italic.c6df35782548da88d862.woff2",
+    "static/media/inter-latin-ext-opsz-normal.woff2": "/dengsongpageV2/static/media/inter-latin-ext-opsz-normal.75c8a6e5313dc437aeaa.woff2",
+    "static/media/newsreader-latin-opsz-normal.woff2": "/dengsongpageV2/static/media/newsreader-latin-opsz-normal.e1fc2e638b8ccb889193.woff2",
+    "static/media/newsreader-latin-ext-opsz-italic.woff2": "/dengsongpageV2/static/media/newsreader-latin-ext-opsz-italic.4bfa07c52e9f376674af.woff2",
+    "static/media/newsreader-latin-ext-opsz-normal.woff2": "/dengsongpageV2/static/media/newsreader-latin-ext-opsz-normal.10bcf83481d883d07724.woff2",
+    "static/media/inter-latin-opsz-normal.woff2": "/dengsongpageV2/static/media/inter-latin-opsz-normal.03c0341409d602050531.woff2",
+    "static/media/inter-cyrillic-ext-opsz-normal.woff2": "/dengsongpageV2/static/media/inter-cyrillic-ext-opsz-normal.f2afa6eb940926f5f26d.woff2",
+    "static/media/inter-greek-opsz-normal.woff2": "/dengsongpageV2/static/media/inter-greek-opsz-normal.d63f82d11d4baed053e5.woff2",
+    "static/media/inter-cyrillic-opsz-normal.woff2": "/dengsongpageV2/static/media/inter-cyrillic-opsz-normal.62bf6d2fa5e92f8abebe.woff2",
+    "static/media/newsreader-vietnamese-opsz-italic.woff2": "/dengsongpageV2/static/media/newsreader-vietnamese-opsz-italic.926a5e239533e9a94e5a.woff2",
+    "static/media/newsreader-vietnamese-opsz-normal.woff2": "/dengsongpageV2/static/media/newsreader-vietnamese-opsz-normal.26239aed14fc26410c5a.woff2",
+    "static/media/inter-greek-ext-opsz-normal.woff2": "/dengsongpageV2/static/media/inter-greek-ext-opsz-normal.88581b0aa4e2d19502a4.woff2",
+    "static/media/inter-vietnamese-opsz-normal.woff2": "/dengsongpageV2/static/media/inter-vietnamese-opsz-normal.a38432bd3ea1b588d31c.woff2",
+    "static/media/noto-serif-sc-subset.woff": "/dengsongpageV2/static/media/noto-serif-sc-subset.009fbc0b371716d5bc71.woff",
+    "index.html": "/dengsongpageV2/index.html",
+    "main.934d7894.css.map": "/dengsongpageV2/static/css/main.934d7894.css.map",
+    "main.fadc3127.js.map": "/dengsongpageV2/static/js/main.fadc3127.js.map",
+    "787.f98c63ca.chunk.js.map": "/dengsongpageV2/static/js/787.f98c63ca.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.934d7894.css",
+    "static/js/main.fadc3127.js"
+  ]
+}
