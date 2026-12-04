@@ -10,15 +10,18 @@
 }
 
 :root {
-  --paper: #f6f4ef;
-  --paper-deep: #eeebe4;
-  --ink: #1b1a17;
-  --ink-soft: #3b3934;
-  --muted: #6e6a62;
-  --rule: #dfdbd2;
-  --rule-strong: #cdc8bd;
-  --accent: #a63a28;
-  --ok: #3f7a57;
+  --paper: #f8f9fb;
+  --paper-deep: #eef1f6;
+  --paper-glass: rgba(248, 249, 251, 0.9);
+  --ink: #12151b;
+  --ink-soft: #363c47;
+  --muted: #646b78;
+  --rule: #e2e6ec;
+  --rule-strong: #c9d0da;
+  --accent: #2a4d9b;
+  --accent-line: rgba(42, 77, 155, 0.32);
+  --accent-wash: rgba(42, 77, 155, 0.14);
+  --ok: #2f7a55;
 
   --serif: "Newsreader Variable", "Noto Serif SC Subset", "Songti SC", "STSong",
     "Noto Serif CJK SC", "Source Han Serif SC", Georgia, "Times New Roman", serif;
@@ -89,7 +92,7 @@ button {
 }
 
 ::selection {
-  background: rgba(166, 58, 40, 0.16);
+  background: var(--accent-wash);
   color: var(--ink);
 }
 

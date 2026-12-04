@@ -478,7 +478,7 @@
   align-items: center;
   margin-right: 0.85rem;
   padding: 0.18rem 0.7rem;
-  border: 1px solid rgba(166, 58, 40, 0.32);
+  border: 1px solid var(--accent-line);
   border-radius: 999px;
   font-size: 0.8125rem;
   font-weight: 500;
@@ -730,7 +730,7 @@
     padding: 0 var(--gutter);
     overflow-x: auto;
     scrollbar-width: none;
-    background: rgba(246, 244, 239, 0.9);
+    background: var(--paper-glass);
     -webkit-backdrop-filter: saturate(1.4) blur(12px);
     backdrop-filter: saturate(1.4) blur(12px);
     border-bottom: 1px solid var(--rule);

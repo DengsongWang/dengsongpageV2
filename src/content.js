@@ -66,7 +66,6 @@ export const job = {
 export const activities = [
   {
     title: "Toronto Visual AI Hackathon 2025",
-    href: "https://voxel51.com/computer-vision-events/visual-ai-hackathon-march-22-2025/",
     role: "First Prize Team Member",
     date: "March 2025",
     location: "Toronto, Ontario",

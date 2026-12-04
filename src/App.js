@@ -314,9 +314,13 @@ function App() {
                 <p className="entry-when">{a.date}</p>
                 <div className="entry-body">
                   <h3 className="entry-title">
-                    <ExternalLink href={a.href} className="title-link">
-                      {a.title}
-                    </ExternalLink>
+                    {a.href ? (
+                      <ExternalLink href={a.href} className="title-link">
+                        {a.title}
+                      </ExternalLink>
+                    ) : (
+                      a.title
+                    )}
                   </h3>
                   <p className="entry-meta">
                     <span className="badge">{a.role}</span>
